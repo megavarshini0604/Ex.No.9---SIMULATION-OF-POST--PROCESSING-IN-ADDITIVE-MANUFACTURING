@@ -48,13 +48,24 @@
 
 ## OUTPUT :
 ### Support Removal
+.
+
+.
+
+.
+
+.
 
 <img width="1070" height="562" alt="image" src="https://github.com/user-attachments/assets/2189de69-dd4e-4e43-9e54-d024705bdc71" />
 
 ### UV Curing
 
 <img width="1086" height="570" alt="image" src="https://github.com/user-attachments/assets/4fe19bcb-8864-4a95-9489-8be94ade0355" />
+.
 
+.
+
+.
 ### Heat Treatment
 
 <img width="1082" height="582" alt="image" src="https://github.com/user-attachments/assets/7bdcc680-80f6-4ee2-b262-44ffcd235b97" />
