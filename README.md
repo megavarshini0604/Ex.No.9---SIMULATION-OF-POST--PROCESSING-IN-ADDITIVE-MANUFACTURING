@@ -16,6 +16,9 @@
 #### 3. The selected part appears in the blank space on the left.
 #### 4. If the sequence is incorrect, follow the part name shown in the pop-up.
 
+.
+
+.
 
 
 <img width="762" height="701" alt="image" src="https://github.com/user-attachments/assets/b3c697f2-0a6c-4cb3-b7cd-d28b6ada267a" />
@@ -67,6 +70,9 @@
 
 .
 ### Heat Treatment
+.
+
+.
 
 <img width="1082" height="582" alt="image" src="https://github.com/user-attachments/assets/7bdcc680-80f6-4ee2-b262-44ffcd235b97" />
 
