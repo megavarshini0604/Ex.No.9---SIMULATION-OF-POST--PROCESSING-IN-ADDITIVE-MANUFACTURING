@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 02-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -10,45 +10,58 @@
 
 ## PROCEDURE:
 
-## Procedure for support removal
-### 1.	Select support removal from the list.
-### 2.	All the parts related to support removal are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### Procedure for Support Removal
+#### 1. Select Support Removal.
+#### 2. Select the displayed parts in order: Start Process → Product with Support → Container with Solution → Product in Container → Final Product → Stop Process.
+#### 3. The selected part appears in the blank space on the left.
+#### 4. If the sequence is incorrect, follow the part name shown in the pop-up.
 
-## Procedure for UV Curing
-### 1.	Select UV curing from the list.
-### 2.	All the parts related to UV curing are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part will be selected then it will open in the blank space on the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-## Procedure for heat treatment
-### 1.	Select heat treatment from the list.
-### 2.	All the parts related to heat treatment are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+
+<img width="762" height="701" alt="image" src="https://github.com/user-attachments/assets/b3c697f2-0a6c-4cb3-b7cd-d28b6ada267a" />
+
+
+
+### Procedure for UV Curing
+#### 1. Select UV Curing.
+#### 2. Select the displayed parts in order: Start Process → Part Before Curing → UV Curing Machine → Part in Machine → Final Part → Stop Process.
+#### 3. The selected part appears in the blank space on the left.
+#### 4. If the sequence is incorrect, follow the part name shown in the pop-up.
+
+
+
+<img width="762" height="692" alt="image" src="https://github.com/user-attachments/assets/01cb70d3-33f6-4e6b-919b-fe9471799284" />
+
+
+
+### Procedure for Heat Treatment
+#### 1. Select Heat Treatment.
+#### 2. Select the displayed parts in order: Start Process → Part Before Treatment → Heat Treatment Oven → Part in Oven → Final Part → Stop Process.
+#### 3. The selected part appears in the blank space on the left.
+#### 4. If the sequence is incorrect, follow the part name shown in the pop-up.
+
+
+
+<img width="777" height="707" alt="image" src="https://github.com/user-attachments/assets/369ddb04-9134-488f-b058-7fd90c0da01c" />
+
+
 
 ## OUTPUT :
+### Support Removal
 
-## Support Removal Process
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
+<img width="1070" height="562" alt="image" src="https://github.com/user-attachments/assets/2189de69-dd4e-4e43-9e54-d024705bdc71" />
 
-## UV Curing of 3D printed part
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/b8aaa899-f319-4192-9dd7-126717137bfd)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/5fa69c3d-4e61-4226-b2ad-b0765c0cd498)
+### UV Curing
 
-## Heat Treatment of 3D printed part
-![123_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/22c2fbe1-2159-46bf-b6aa-d7704484aa8a)
-![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
+<img width="1086" height="570" alt="image" src="https://github.com/user-attachments/assets/4fe19bcb-8864-4a95-9489-8be94ade0355" />
 
-## Output:
+### Heat Treatment
 
-### Name:
-### Register Number:
+<img width="1082" height="582" alt="image" src="https://github.com/user-attachments/assets/7bdcc680-80f6-4ee2-b262-44ffcd235b97" />
+
+
+### Name: MEGAVARSHINI.A
+### Register Number: 26019284
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
